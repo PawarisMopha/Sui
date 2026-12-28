@@ -1,0 +1,9 @@
+2026-12-28T11:40:43.1800000Z Evaluating safe_outputs.if
+2026-12-28T11:40:43.1800000Z Evaluating: ((!cancelled()) && (needs.agent.result != 'skipped') && (needs.detection.result == 'success'))
+2026-12-28T11:40:43.1800000Z Expanded: (!false && ('failure' != 'skipped') && ('success' == 'success'))
+2026-12-28T11:40:43.1800000Z Result: true
+2026-12-28T11:40:43.4230000Z Job is waiting for a hosted runner to come online.
+2026-12-28T11:40:43.4230000Z Job is about to start running on the hosted runner: GitHub Actions 1000020396
+2026-12-28T11:40:43.4170000Z Requested labels: ubuntu-slim
+2026-12-28T11:40:43.4170000Z Job defined at: PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master
+2026-12-28T11:40:43.4170000Z Waiting for a runner to pick up this job...

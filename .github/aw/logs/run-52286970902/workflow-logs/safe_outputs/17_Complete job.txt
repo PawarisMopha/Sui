@@ -1,0 +1,13 @@
+﻿2026-12-28T11:40:54.2551316Z Evaluate and set job outputs
+2026-12-28T11:40:54.2563552Z Set output 'code_push_failure_count'
+2026-12-28T11:40:54.2565801Z Set output 'create_discussion_error_count'
+2026-12-28T11:40:54.2567843Z Set output 'process_safe_outputs_items_applied'
+2026-12-28T11:40:54.2568766Z Set output 'process_safe_outputs_items_cancelled'
+2026-12-28T11:40:54.2569654Z Set output 'process_safe_outputs_items_deferred'
+2026-12-28T11:40:54.2570784Z Set output 'process_safe_outputs_items_failed'
+2026-12-28T11:40:54.2571656Z Set output 'process_safe_outputs_items_skipped'
+2026-12-28T11:40:54.2572514Z Set output 'process_safe_outputs_items_succeeded'
+2026-12-28T11:40:54.2573373Z Set output 'process_safe_outputs_items_warnings'
+2026-12-28T11:40:54.2574315Z Set output 'process_safe_outputs_processed_count'
+2026-12-28T11:40:54.2575150Z Set output 'process_safe_outputs_status'
+2026-12-28T11:40:54.2576417Z Cleaning up orphan processes

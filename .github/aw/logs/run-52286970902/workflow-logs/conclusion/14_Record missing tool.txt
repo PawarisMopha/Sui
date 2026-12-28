@@ -1,0 +1,44 @@
+﻿2026-12-28T11:41:09.4905359Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-28T11:41:09.4906239Z with:
+2026-12-28T11:41:09.4910326Z   github-token: ***
+2026-12-28T11:41:09.4912702Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'missing_tool.cjs'));
+await main();
+
+2026-12-28T11:41:09.4915210Z   debug: false
+2026-12-28T11:41:09.4915728Z   user-agent: actions/github-script
+2026-12-28T11:41:09.4916323Z   result-encoding: json
+2026-12-28T11:41:09.4916819Z   retries: 0
+2026-12-28T11:41:09.4917322Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-28T11:41:09.4917941Z env:
+2026-12-28T11:41:09.4918393Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-28T11:41:09.4918943Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-28T11:41:09.4919518Z   GH_AW_OTEL_METRICS: true
+2026-12-28T11:41:09.4920086Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-28T11:41:09.4921651Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=PawarisMopha/Sui,gh-aw.run.id=52286970902,github.run_id=52286970902,gh-aw.engine.id=copilot
+2026-12-28T11:41:09.4923010Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-28T11:41:09.4923562Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-28T11:41:09.4924092Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-28T11:41:09.4924683Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-28T11:41:09.4925330Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-28T11:41:09.4926439Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-28T11:41:09.4928142Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-28T11:41:09.4929695Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-28T11:41:09.4930689Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-28T11:41:09.4931644Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-28T11:41:09.4932555Z   GITHUB_AW_OTEL_TRACE_ID: 94e2a7d623da1c5be31c035f8b9af521
+2026-12-28T11:41:09.4933292Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 40bda685c940f73a
+2026-12-28T11:41:09.4934184Z   GITHUB_AW_OTEL_JOB_START_MS: 1798458066011
+2026-12-28T11:41:09.4934855Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-28T11:41:09.4935515Z   GH_AW_MISSING_TOOL_CREATE_ISSUE: true
+2026-12-28T11:41:09.4936118Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-28T11:41:09.4937096Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/Sui/blob/master/.github/workflows/repo-status.md
+2026-12-28T11:41:09.4938079Z   GH_AW_ENGINE_ID: copilot
+2026-12-28T11:41:09.4938593Z   GH_AW_ENGINE_MODEL: auto
+2026-12-28T11:41:09.4939125Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-28T11:41:09.4939692Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-28T11:41:09.4940254Z ##[endgroup]
+2026-12-28T11:41:09.6166150Z Max count: unlimited

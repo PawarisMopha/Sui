@@ -1,0 +1,44 @@
+﻿2026-12-28T11:39:07.5096679Z ##[group]Run node -e "const fs=require('node:fs'); const path=require('node:path'); const readPrompt=file=>{try{return fs.readFileSync(file,'utf8');}catch(error){if(error.code==='ENOENT')return '';throw error;}}; let prompt=readPrompt(process.env.GH_AW_ROUTING_PROMPT); if (!prompt.trim()) prompt=readPrompt(process.env.GH_AW_ROUTING_PROMPT_FALLBACK); if (!prompt.trim()) throw new Error('Rendered workflow prompt is empty; cannot route this task'); const destination=process.env.GH_AW_ROUTING_CONVERSATION_FILE; fs.mkdirSync(path.dirname(destination),{recursive:true,mode:0o700}); fs.writeFileSync(destination,JSON.stringify([{role:'user',parts:[{text:prompt}]}]),{mode:0o600});"
+2026-12-28T11:39:07.5101134Z [36;1mnode -e "const fs=require('node:fs'); const path=require('node:path'); const readPrompt=file=>{try{return fs.readFileSync(file,'utf8');}catch(error){if(error.code==='ENOENT')return '';throw error;}}; let prompt=readPrompt(process.env.GH_AW_ROUTING_PROMPT); if (!prompt.trim()) prompt=readPrompt(process.env.GH_AW_ROUTING_PROMPT_FALLBACK); if (!prompt.trim()) throw new Error('Rendered workflow prompt is empty; cannot route this task'); const destination=process.env.GH_AW_ROUTING_CONVERSATION_FILE; fs.mkdirSync(path.dirname(destination),{recursive:true,mode:0o700}); fs.writeFileSync(destination,JSON.stringify([{role:'user',parts:[{text:prompt}]}]),{mode:0o600});"[0m
+2026-12-28T11:39:07.5140082Z shell: /usr/bin/bash -e {0}
+2026-12-28T11:39:07.5140525Z env:
+2026-12-28T11:39:07.5140745Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-28T11:39:07.5141017Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-28T11:39:07.5141266Z   GH_AW_OTEL_METRICS: true
+2026-12-28T11:39:07.5141528Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-28T11:39:07.5142256Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=PawarisMopha/Sui,gh-aw.run.id=52286970902,github.run_id=52286970902,gh-aw.engine.id=copilot
+2026-12-28T11:39:07.5143107Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-28T11:39:07.5143368Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-28T11:39:07.5143617Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-28T11:39:07.5143895Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-28T11:39:07.5144199Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-28T11:39:07.5144442Z   DEFAULT_BRANCH: master
+2026-12-28T11:39:07.5144680Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-28T11:39:07.5144915Z   GH_AW_ASSETS_BRANCH: 
+2026-12-28T11:39:07.5145135Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-28T11:39:07.5145423Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-28T11:39:07.5145738Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-28T11:39:07.5146002Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-28T11:39:07.5146251Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-28T11:39:07.5146508Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-28T11:39:07.5146764Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-28T11:39:07.5147006Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-28T11:39:07.5147249Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-28T11:39:07.5162440Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-28T11:39:07.5162901Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-28T11:39:07.5163173Z   GH_AW_PR_HEAD_REPO: 
+2026-12-28T11:39:07.5163409Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-28T11:39:07.5163656Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-28T11:39:07.5163911Z   GH_AW_WORKFLOW_ID_SANITIZED: repostatus
+2026-12-28T11:39:07.5164319Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-28T11:39:07.5164774Z   GITHUB_AW_OTEL_TRACE_ID: 94e2a7d623da1c5be31c035f8b9af521
+2026-12-28T11:39:07.5165146Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c469186c000028d0
+2026-12-28T11:39:07.5165474Z   GITHUB_AW_OTEL_JOB_START_MS: 1798457915062
+2026-12-28T11:39:07.5165806Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-iuvb43
+2026-12-28T11:39:07.5166143Z   GH_AW_RUNTIME_TMP_ID: 2049:8531054:1001
+2026-12-28T11:39:07.5166436Z   TMPDIR: /tmp/gh-aw-runtime-iuvb43
+2026-12-28T11:39:07.5166918Z   GH_AW_COPILOT_SDK_MCP_CONFIG_SHA256: f37b9fe00cdf0411f757c305609a2018e7406389319dcfa63557acc0c360594d
+2026-12-28T11:39:07.5167465Z   GH_AW_ROUTING_PROMPT: /tmp/gh-aw/aw-prompts/user.txt
+2026-12-28T11:39:07.5168113Z   GH_AW_ROUTING_PROMPT_FALLBACK: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-28T11:39:07.5168579Z   GH_AW_ROUTING_CONVERSATION_FILE: /tmp/gh-aw/routing-conversation.json
+2026-12-28T11:39:07.5169006Z ##[endgroup]

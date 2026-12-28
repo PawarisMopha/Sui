@@ -1,0 +1,9 @@
+2026-12-28T11:39:32.3080000Z Evaluating detection.if
+2026-12-28T11:39:32.3080000Z Evaluating: (always() && (needs.agent.result != 'skipped'))
+2026-12-28T11:39:32.3080000Z Expanded: (true && ('failure' != 'skipped'))
+2026-12-28T11:39:32.3080000Z Result: true
+2026-12-28T11:39:32.5580000Z Job is about to start running on the hosted runner: GitHub Actions 1000020395
+2026-12-28T11:39:32.5540000Z Job is waiting for a hosted runner to come online.
+2026-12-28T11:39:32.5510000Z Requested labels: ubuntu-latest
+2026-12-28T11:39:32.5510000Z Job defined at: PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master
+2026-12-28T11:39:32.5510000Z Waiting for a runner to pick up this job...

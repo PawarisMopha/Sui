@@ -1,0 +1,9 @@
+2026-12-28T11:38:20.2310000Z Evaluating agent.if
+2026-12-28T11:38:20.2310000Z Evaluating: (success() && (((needs.activation.outputs.daily_ai_credits_exceeded != 'true') && (needs.activation.outputs.daily_ai_credits_guardrail_status != 'quota_blocked'))))
+2026-12-28T11:38:20.2310000Z Expanded: (true && (('false' != 'true') && ('skipped' != 'quota_blocked')))
+2026-12-28T11:38:20.2310000Z Result: true
+2026-12-28T11:38:20.3660000Z Requested labels: ubuntu-latest
+2026-12-28T11:38:20.3660000Z Job defined at: PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master
+2026-12-28T11:38:20.3660000Z Waiting for a runner to pick up this job...
+2026-12-28T11:38:20.3760000Z Job is about to start running on the hosted runner: GitHub Actions 1000020394
+2026-12-28T11:38:20.3730000Z Job is waiting for a hosted runner to come online.

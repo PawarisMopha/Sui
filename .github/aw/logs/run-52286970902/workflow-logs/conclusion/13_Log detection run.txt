@@ -1,0 +1,54 @@
+﻿2026-12-28T11:41:08.6217897Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-28T11:41:08.6219388Z with:
+2026-12-28T11:41:08.6223793Z   github-token: ***
+2026-12-28T11:41:08.6225902Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_detection_runs.cjs'));
+await main();
+
+2026-12-28T11:41:08.6228099Z   debug: false
+2026-12-28T11:41:08.6228586Z   user-agent: actions/github-script
+2026-12-28T11:41:08.6229168Z   result-encoding: json
+2026-12-28T11:41:08.6229667Z   retries: 0
+2026-12-28T11:41:08.6230177Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-28T11:41:08.6230792Z env:
+2026-12-28T11:41:08.6231472Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-28T11:41:08.6232046Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-28T11:41:08.6232598Z   GH_AW_OTEL_METRICS: true
+2026-12-28T11:41:08.6233180Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-28T11:41:08.6234511Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=PawarisMopha/Sui,gh-aw.run.id=52286970902,github.run_id=52286970902,gh-aw.engine.id=copilot
+2026-12-28T11:41:08.6236092Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-28T11:41:08.6236712Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-28T11:41:08.6237257Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-28T11:41:08.6237864Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-28T11:41:08.6238635Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-28T11:41:08.6239746Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-28T11:41:08.6241644Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-28T11:41:08.6243188Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-28T11:41:08.6244193Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-28T11:41:08.6244947Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-28T11:41:08.6245857Z   GITHUB_AW_OTEL_TRACE_ID: 94e2a7d623da1c5be31c035f8b9af521
+2026-12-28T11:41:08.6246605Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 40bda685c940f73a
+2026-12-28T11:41:08.6247265Z   GITHUB_AW_OTEL_JOB_START_MS: 1798458066011
+2026-12-28T11:41:08.6247926Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-28T11:41:08.6248580Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-28T11:41:08.6249533Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/Sui/blob/master/.github/workflows/repo-status.md
+2026-12-28T11:41:08.6250718Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/Sui/actions/runs/52286970902
+2026-12-28T11:41:08.6251752Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-28T11:41:08.6252363Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-28T11:41:08.6252964Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-28T11:41:08.6253530Z   GH_AW_DETECTION_MODELS: []
+2026-12-28T11:41:08.6254116Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-28T11:41:08.6254756Z   GH_AW_RUN_DETECTION: true
+2026-12-28T11:41:08.6255266Z ##[endgroup]
+2026-12-28T11:41:08.8068408Z Detection conclusion: warning
+2026-12-28T11:41:08.8074777Z Detection category: detector_execution_failure
+2026-12-28T11:41:08.8080063Z Workflow name: Repo Status
+2026-12-28T11:41:08.8083585Z Run URL: https://github.com/PawarisMopha/Sui/actions/runs/52286970902
+2026-12-28T11:41:08.8087069Z Detection problem detected (warning), posting to tracking issue
+2026-12-28T11:41:08.8097794Z Searching for detection runs issue: "[aw] Detection Runs"
+2026-12-28T11:41:09.0924144Z No detection runs issue found, creating one
+2026-12-28T11:41:09.4719374Z POST /repos/PawarisMopha/Sui/issues - 410 with id 1B00:11A5E7:3FA867A:B880903:6B324AD5 in 249ms
+2026-12-28T11:41:09.4731864Z ##[warning]Could not create detection runs issue: Issues has been disabled in this repository. - https://docs.github.com/rest/issues/issues#create-an-issue

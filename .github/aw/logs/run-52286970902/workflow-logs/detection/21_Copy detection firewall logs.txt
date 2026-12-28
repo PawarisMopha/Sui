@@ -1,0 +1,28 @@
+﻿2026-12-28T11:40:38.8660668Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/logs /tmp/gh-aw/threat-detection/sandbox/firewall/logs
+2026-12-28T11:40:38.8661249Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/logs /tmp/gh-aw/threat-detection/sandbox/firewall/logs[0m
+2026-12-28T11:40:38.8661779Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/audit /tmp/gh-aw/threat-detection/sandbox/firewall/audit[0m
+2026-12-28T11:40:38.8693881Z shell: /usr/bin/bash -e {0}
+2026-12-28T11:40:38.8694114Z env:
+2026-12-28T11:40:38.8694251Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-28T11:40:38.8694423Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-28T11:40:38.8694584Z   GH_AW_OTEL_METRICS: true
+2026-12-28T11:40:38.8694755Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-28T11:40:38.8695227Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=PawarisMopha/Sui,gh-aw.run.id=52286970902,github.run_id=52286970902,gh-aw.engine.id=copilot
+2026-12-28T11:40:38.8695654Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-28T11:40:38.8695811Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-28T11:40:38.8695966Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-28T11:40:38.8696144Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-28T11:40:38.8696332Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-28T11:40:38.8696489Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-28T11:40:38.8696705Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-28T11:40:38.8696976Z   GITHUB_AW_OTEL_TRACE_ID: 94e2a7d623da1c5be31c035f8b9af521
+2026-12-28T11:40:38.8697199Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 7aa87776a4a7de61
+2026-12-28T11:40:38.8697392Z   GITHUB_AW_OTEL_JOB_START_MS: 1798457984762
+2026-12-28T11:40:38.8697589Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-c79Xr5
+2026-12-28T11:40:38.8697777Z   GH_AW_RUNTIME_TMP_ID: 66305:8578427:1001
+2026-12-28T11:40:38.8697956Z   TMPDIR: /tmp/gh-aw-runtime-c79Xr5
+2026-12-28T11:40:38.8698330Z   GH_AW_DYNAMIC_SECRET_VALUE_DETECTION_SDK: ***
+2026-12-28T11:40:38.8698606Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-28T11:40:38.8698856Z ##[endgroup]
+2026-12-28T11:40:38.9667961Z safe_copy tree /tmp/gh-aw/sandbox/firewall/logs -> /tmp/gh-aw/threat-detection/sandbox/firewall/logs: copied 7 file(s); skipped 0 symlink(s), 0 special file(s), 0 existing, 0 excluded; refused 0
+2026-12-28T11:40:39.0336917Z safe_copy tree /tmp/gh-aw/sandbox/firewall/audit -> /tmp/gh-aw/threat-detection/sandbox/firewall/audit: copied 6 file(s); skipped 0 symlink(s), 0 special file(s), 0 existing, 0 excluded; refused 0

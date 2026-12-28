@@ -1,0 +1,23 @@
+﻿2026-12-28T11:39:46.6945715Z ##[group]Run mkdir -p "/tmp/gh-aw/threat-detection"
+2026-12-28T11:39:46.6946129Z [36;1mmkdir -p "/tmp/gh-aw/threat-detection"[0m
+2026-12-28T11:39:46.6946507Z [36;1mevidence_tmp="/tmp/gh-aw/threat-detection/execution.json.tmp"[0m
+2026-12-28T11:39:46.6947156Z [36;1mprintf '{"version":1,"component":"detection","run_id":%s,"run_attempt":%s,"state":"not_started"}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$evidence_tmp"[0m
+2026-12-28T11:39:46.6947808Z [36;1mmv "$evidence_tmp" "/tmp/gh-aw/threat-detection/execution.json"[0m
+2026-12-28T11:39:46.6988989Z shell: /usr/bin/bash -e {0}
+2026-12-28T11:39:46.6989262Z env:
+2026-12-28T11:39:46.6989467Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-28T11:39:46.6989730Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-28T11:39:46.6989973Z   GH_AW_OTEL_METRICS: true
+2026-12-28T11:39:46.6990210Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-28T11:39:46.6990881Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=PawarisMopha/Sui,gh-aw.run.id=52286970902,github.run_id=52286970902,gh-aw.engine.id=copilot
+2026-12-28T11:39:46.6991580Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-28T11:39:46.6991830Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-28T11:39:46.6992066Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-28T11:39:46.6992517Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-28T11:39:46.6992803Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-28T11:39:46.6993024Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-28T11:39:46.6993335Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-28T11:39:46.6993727Z   GITHUB_AW_OTEL_TRACE_ID: 94e2a7d623da1c5be31c035f8b9af521
+2026-12-28T11:39:46.6994063Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 7aa87776a4a7de61
+2026-12-28T11:39:46.6994351Z   GITHUB_AW_OTEL_JOB_START_MS: 1798457984762
+2026-12-28T11:39:46.6994601Z ##[endgroup]

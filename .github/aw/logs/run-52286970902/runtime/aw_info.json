@@ -1,0 +1,70 @@
+{
+  "engine_id": "copilot",
+  "engine_name": "GitHub Copilot CLI",
+  "model": "auto",
+  "version": "1.0.115",
+  "agent_version": "1.0.115",
+  "workflow_name": "Repo Status",
+  "workflow_id": "PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master",
+  "agent_metadata": {},
+  "workflow_call_id": "52286970902-1:PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master",
+  "caller_workflow_ref": "PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master",
+  "experimental": false,
+  "supports_tools_allowlist": true,
+  "cache_memory": false,
+  "run_id": 52286970902,
+  "run_number": 1,
+  "run_attempt": "1",
+  "repository": "PawarisMopha/Sui",
+  "ref": "refs/heads/master",
+  "sha": "d4916311e40f1ae74a6b4a305e6ad191fde06d31",
+  "actor": "PawarisMopha",
+  "event_name": "workflow_dispatch",
+  "target_repo": "",
+  "staged": false,
+  "dry_run": false,
+  "allowed_domains": [
+    "defaults"
+  ],
+  "firewall_enabled": true,
+  "awf_version": "v0.29.23",
+  "awmg_version": "",
+  "agent_runtime": "",
+  "steps": {
+    "firewall": "squid"
+  },
+  "created_at": "2026-12-28T11:38:09.419Z",
+  "cli_version": "v1.4.8",
+  "engine_harness": "copilot-cli",
+  "workflow_ref": "PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master",
+  "workflow_sha": "d4916311e40f1ae74a6b4a305e6ad191fde06d31",
+  "execution_environment": {
+    "os": "Linux",
+    "architecture": "X64"
+  },
+  "server_url": "https://github.com",
+  "model_config": {
+    "routing": {
+      "enabled": true,
+      "goal": "cost",
+      "mode": "auto"
+    },
+    "models": {
+      "allowed": [],
+      "blocked": []
+    },
+    "max_ai_credits_source": "default",
+    "max_ai_credits": 1000
+  },
+  "github_event": {
+    "name": "workflow_dispatch",
+    "sender": "PawarisMopha"
+  },
+  "requested_model": "auto",
+  "model_routing": {
+    "status": "failed",
+    "source": "awf-routing",
+    "failure_code": "no_route",
+    "detail": "No available model and effort is supported for the selected provider"
+  }
+}

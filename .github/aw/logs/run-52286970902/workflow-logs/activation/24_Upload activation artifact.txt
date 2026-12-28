@@ -1,0 +1,55 @@
+﻿2026-12-28T11:38:15.0368465Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-28T11:38:15.0369507Z with:
+2026-12-28T11:38:15.0369939Z   name: activation
+2026-12-28T11:38:15.0370444Z   include-hidden-files: true
+2026-12-28T11:38:15.0374675Z   path: /tmp/gh-aw/aw_info.json
+/tmp/gh-aw/models.json
+/tmp/gh-aw/aw-prompts/prompt.txt
+/tmp/gh-aw/aw-prompts/system.txt
+/tmp/gh-aw/aw-prompts/user.txt
+/tmp/gh-aw/aw-prompts/prompt-template.txt
+/tmp/gh-aw/aw-prompts/prompt-import-tree.json
+/tmp/gh-aw/aw-prompts/prompt-literal-values.json
+/tmp/gh-aw/github_rate_limits.jsonl
+/tmp/gh-aw/base
+/tmp/gh-aw/.github/agents
+/tmp/gh-aw/.github/skills
+/tmp/gh-aw/skill_inventory.json
+
+2026-12-28T11:38:15.0378671Z   if-no-files-found: ignore
+2026-12-28T11:38:15.0379211Z   retention-days: 1
+2026-12-28T11:38:15.0379721Z   compression-level: 6
+2026-12-28T11:38:15.0380229Z   overwrite: false
+2026-12-28T11:38:15.0380700Z   archive: true
+2026-12-28T11:38:15.0381132Z env:
+2026-12-28T11:38:15.0381566Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-28T11:38:15.0382194Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-28T11:38:15.0382776Z   GH_AW_OTEL_METRICS: true
+2026-12-28T11:38:15.0383348Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-28T11:38:15.0385272Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=PawarisMopha/Sui,gh-aw.run.id=52286970902,github.run_id=52286970902,gh-aw.engine.id=copilot
+2026-12-28T11:38:15.0387448Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-28T11:38:15.0388049Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-28T11:38:15.0388611Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-28T11:38:15.0389249Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-28T11:38:15.0389979Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-28T11:38:15.0390567Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-28T11:38:15.0391169Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-28T11:38:15.0392039Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-28T11:38:15.0393150Z   GITHUB_AW_OTEL_TRACE_ID: 94e2a7d623da1c5be31c035f8b9af521
+2026-12-28T11:38:15.0394197Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: b065d87ffc7a6464
+2026-12-28T11:38:15.0394965Z   GITHUB_AW_OTEL_JOB_START_MS: 1798457888862
+2026-12-28T11:38:15.0395616Z ##[endgroup]
+2026-12-28T11:38:15.4423298Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-28T11:38:15.4456188Z The least common ancestor is /tmp/gh-aw. This will be the root directory of the artifact
+2026-12-28T11:38:15.4458615Z With the provided path, there will be 11 files uploaded
+2026-12-28T11:38:15.4675004Z Artifact name is valid!
+2026-12-28T11:38:15.4685704Z Root directory input is valid!
+2026-12-28T11:38:15.7503226Z Uploading artifact: activation.zip
+2026-12-28T11:38:15.7577427Z Beginning upload of artifact content to blob storage
+2026-12-28T11:38:16.2315002Z Uploaded bytes 268906
+2026-12-28T11:38:16.2813628Z Finished uploading artifact content to blob storage!
+2026-12-28T11:38:16.2821196Z SHA256 digest of uploaded artifact is 56dc96b54c72b994f37525bbc923b32220da2d602fd1ba4f772c52deeaef210b
+2026-12-28T11:38:16.2825736Z Finalizing artifact upload
+2026-12-28T11:38:16.7290769Z Artifact activation successfully finalized. Artifact ID 18046722129
+2026-12-28T11:38:16.7295564Z Artifact activation has been successfully uploaded! Final size is 268906 bytes. Artifact ID is 18046722129
+2026-12-28T11:38:16.7306533Z Artifact download URL: https://github.com/PawarisMopha/Sui/actions/runs/52286970902/artifacts/18046722129

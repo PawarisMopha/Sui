@@ -1,0 +1,25 @@
+﻿2026-12-28T11:41:08.3908066Z ##[group]Run test ! -L /tmp/gh-aw
+2026-12-28T11:41:08.3908763Z [36;1mtest ! -L /tmp/gh-aw[0m
+2026-12-28T11:41:08.3909368Z [36;1mrm -rf -- /tmp/gh-aw/azure-broker[0m
+2026-12-28T11:41:08.3910213Z [36;1mtest ! -e /tmp/gh-aw/azure-broker && test ! -L /tmp/gh-aw/azure-broker[0m
+2026-12-28T11:41:08.3919366Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-28T11:41:08.3920107Z env:
+2026-12-28T11:41:08.3920576Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-28T11:41:08.3921617Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-28T11:41:08.3922198Z   GH_AW_OTEL_METRICS: true
+2026-12-28T11:41:08.3922756Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-28T11:41:08.3924105Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=PawarisMopha/Sui,gh-aw.run.id=52286970902,github.run_id=52286970902,gh-aw.engine.id=copilot
+2026-12-28T11:41:08.3925467Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-28T11:41:08.3926023Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-28T11:41:08.3926564Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-28T11:41:08.3927188Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-28T11:41:08.3927844Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-28T11:41:08.3928967Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-28T11:41:08.3930680Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-28T11:41:08.3932407Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-28T11:41:08.3933433Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-28T11:41:08.3934207Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-28T11:41:08.3935127Z   GITHUB_AW_OTEL_TRACE_ID: 94e2a7d623da1c5be31c035f8b9af521
+2026-12-28T11:41:08.3936163Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 40bda685c940f73a
+2026-12-28T11:41:08.3936863Z   GITHUB_AW_OTEL_JOB_START_MS: 1798458066011
+2026-12-28T11:41:08.3937479Z ##[endgroup]

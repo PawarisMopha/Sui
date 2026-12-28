@@ -1,0 +1,50 @@
+﻿2026-12-28T11:38:11.6642143Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-28T11:38:11.6643062Z with:
+2026-12-28T11:38:11.6645641Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_workflow_timestamp_api.cjs'));
+await main();
+
+2026-12-28T11:38:11.6651554Z   github-token: ***
+2026-12-28T11:38:11.6652051Z   debug: false
+2026-12-28T11:38:11.6652543Z   user-agent: actions/github-script
+2026-12-28T11:38:11.6653120Z   result-encoding: json
+2026-12-28T11:38:11.6653605Z   retries: 0
+2026-12-28T11:38:11.6654350Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-28T11:38:11.6654984Z env:
+2026-12-28T11:38:11.6655433Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-28T11:38:11.6655989Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-28T11:38:11.6656526Z   GH_AW_OTEL_METRICS: true
+2026-12-28T11:38:11.6657120Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-28T11:38:11.6658501Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=PawarisMopha/Sui,gh-aw.run.id=52286970902,github.run_id=52286970902,gh-aw.engine.id=copilot
+2026-12-28T11:38:11.6659881Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-28T11:38:11.6660424Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-28T11:38:11.6660948Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-28T11:38:11.6661543Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-28T11:38:11.6662399Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-28T11:38:11.6662960Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-28T11:38:11.6663515Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-28T11:38:11.6664487Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-28T11:38:11.6665418Z   GITHUB_AW_OTEL_TRACE_ID: 94e2a7d623da1c5be31c035f8b9af521
+2026-12-28T11:38:11.6666161Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: b065d87ffc7a6464
+2026-12-28T11:38:11.6666826Z   GITHUB_AW_OTEL_JOB_START_MS: 1798457888862
+2026-12-28T11:38:11.6667490Z   GH_AW_WORKFLOW_FILE: repo-status.lock.yml
+2026-12-28T11:38:11.6668483Z   GH_AW_CONTEXT_WORKFLOW_REF: PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master
+2026-12-28T11:38:11.6669440Z ##[endgroup]
+2026-12-28T11:38:11.8085584Z Checking for stale lock file using frontmatter hash:
+2026-12-28T11:38:11.8092317Z   Source: .github/workflows/repo-status.md
+2026-12-28T11:38:11.8096165Z   Lock file: .github/workflows/repo-status.lock.yml
+2026-12-28T11:38:11.8102063Z Using immutable workflow revision from GITHUB_WORKFLOW_SHA: d4916311e40f1ae74a6b4a305e6ad191fde06d31
+2026-12-28T11:38:11.8106332Z Env workflow ref already identifies this workflow, skipping referenced_workflows API lookup
+2026-12-28T11:38:11.8110147Z GITHUB_WORKFLOW_REF: PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master
+2026-12-28T11:38:11.8114634Z GH_AW_CONTEXT_WORKFLOW_REF: PawarisMopha/Sui/.github/workflows/repo-status.lock.yml@refs/heads/master (available as env fallback)
+2026-12-28T11:38:11.8117481Z GITHUB_REPOSITORY: PawarisMopha/Sui
+2026-12-28T11:38:11.8119562Z Resolved source repo: PawarisMopha/Sui @ d4916311e40f1ae74a6b4a305e6ad191fde06d31
+2026-12-28T11:38:11.8123721Z Same-repo invocation: checking out PawarisMopha/Sui @ d4916311e40f1ae74a6b4a305e6ad191fde06d31
+2026-12-28T11:38:12.4185930Z Frontmatter hash comparison:
+2026-12-28T11:38:12.4188753Z   Lock file hash:    69d55d8d573eede7ccc129f08ff7f93f29f45234df7920d13d1dc797626ac297
+2026-12-28T11:38:12.4191278Z   Recomputed hash:   69d55d8d573eede7ccc129f08ff7f93f29f45234df7920d13d1dc797626ac297
+2026-12-28T11:38:12.4193748Z   Status: ✅ Hashes match
+2026-12-28T11:38:12.4196011Z ✅ Lock file is up to date (hashes match)

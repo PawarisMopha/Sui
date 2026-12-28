@@ -1,0 +1,30 @@
+﻿2026-12-28T11:40:46.4728383Z Current runner version: '2.338.2'
+2026-12-28T11:40:46.4756370Z ##[group]Runner Image Provisioner
+2026-12-28T11:40:46.4757318Z Hosted Compute Agent
+2026-12-28T11:40:46.4757871Z Version: 20261207.648
+2026-12-28T11:40:46.4758493Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-28T11:40:46.4759191Z Build Date: 2026-12-07T12:11:09Z
+2026-12-28T11:40:46.4759863Z Worker ID: {2c84fb01-0e0c-4065-b1d2-add555526efd}
+2026-12-28T11:40:46.4760973Z Region: eastus
+2026-12-28T11:40:46.4761504Z Cloud: Azure
+2026-12-28T11:40:46.4762027Z ##[endgroup]
+2026-12-28T11:40:46.4763452Z ##[group]VM Image
+2026-12-28T11:40:46.4764025Z - OS: Linux (x64)
+2026-12-28T11:40:46.4764643Z - Source: Docker
+2026-12-28T11:40:46.4765178Z - Name: ubuntu:24.04
+2026-12-28T11:40:46.4765701Z - Version: 20261213.83.1
+2026-12-28T11:40:46.4766316Z ##[endgroup]
+2026-12-28T11:40:46.4767291Z ##[group]GITHUB_TOKEN Permissions
+2026-12-28T11:40:46.4769294Z Issues: write
+2026-12-28T11:40:46.4769872Z Metadata: read
+2026-12-28T11:40:46.4770823Z ##[endgroup]
+2026-12-28T11:40:46.4773042Z Secret source: Actions
+2026-12-28T11:40:46.4774063Z Cache mode: write
+2026-12-28T11:40:46.4774707Z Prepare workflow directory
+2026-12-28T11:40:46.5553719Z Prepare all required actions
+2026-12-28T11:40:46.5623843Z Getting action download info
+2026-12-28T11:40:47.0768109Z Download action repository 'github/gh-aw-actions@77d9990c6365a3aec005be071518ac236abafce5' (SHA:77d9990c6365a3aec005be071518ac236abafce5)
+2026-12-28T11:40:47.9306208Z Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-28T11:40:48.0763570Z Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+2026-12-28T11:40:48.2264668Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-28T11:40:48.5623809Z Complete job name: safe_outputs
